@@ -1,0 +1,6 @@
+{
+  "name": "조선왕조실록",
+  "description": "조선왕조실록 검색, 왕/시대별 필터링, 검색 히스토리 관리 및 SNS 공유 기능",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
